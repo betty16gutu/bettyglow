@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BettyGlow Studio | Luxury Makeup</title>
+    <link rel="icon" href="images/logo.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body><script>
+    function togglePrices() {
+        // Căutăm elementul în pagină după ID
+        var overlay = document.getElementById('price-overlay');
+        
+        if (!overlay) {
+            console.error("Eroare: Nu am găsit elementul cu ID-ul price-overlay!");
+            return;
+        }
+
+        // Verificăm dacă este afișat sau nu
+        if (overlay.style.display === "flex") {
+            overlay.style.display = "none";
+            document.body.style.overflow = "auto";
+        } else {
+            overlay.style.display = "flex";
+            document.body.style.overflow = "hidden";
+        }
+    }
+</script>
+
+    <header class="hero-section">
+        <nav class="navbar">
+            <div class="logo">BETTYGLOW</div>
+            <ul>
+                <li><a href="#">Acasă</a></li>
+                <li><a href="#servicii">Servicii</a></li>
+                <li><a href="#despre">Despre</a></li>
+                <li><a href="#rezervari">Rezervări</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-content">
+            <span class="pre-title">Premium Makeup Artist</span>
+            <h1>BETTYGLOW <br> STUDIO</h1>
+            <p class="tagline">Unde eleganța întâlnește perfecțiunea.</p>
+            <div class="hero-buttons">
+                <a href="#servicii" class="cta-button">EXPLOREAZĂ LOOK-URI</a>
+                <a href="#rezervari" class="cta-button gold">RESERVĂ ACUM</a>
+            </div>
+            <div class="hero-social">
+                <a href="https://www.instagram.com/betty_gutu_/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@_be11y_/" target="_blank"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+    </header>
+
+  <section id="servicii" class="services-section">
+    <h2 class="section-title">MAKEUP ARTISTRY</h2>
+    
+    <div class="services-grid">
+        <div class="service-card"><img src="images/2.jpg" alt="Clasic"><h3>Clasic</h3></div>
+        <div class="service-card"><img src="images/4.jpg" alt="Soft Glam"><h3>Soft Glam</h3></div>
+        <div class="service-card"><img src="images/5.jpg" alt="Full Glam"><h3>Full Glam</h3></div>
+        <div class="service-card large-card"><img src="images/9.webp" alt="Smokey"><h3>Smokey Eye</h3></div>
+        <div class="service-card"><img src="images/6.jpg" alt="Mireasă"><h3>Mireasă</h3></div>
+        <div class="service-card"><img src="images/7.jpg" alt="De seară"><h3>De seară</h3></div>
+        <div class="service-card"><img src="images/8.jpg" alt="Natural"><h3>Natural</h3></div>
+    </div>
+
+    <div style="text-align: center; margin-top: 40px;">
+        <button onclick="togglePrices()" class="cta-button gold">CONSULTĂ LISTA DE PREȚURI</button>
+    </div>
+</section>
+
+        <div id="price-overlay" class="price-overlay" style="display: none;">
+    <div class="price-modal">
+        <button type="button" class="close-btn" onclick="togglePrices()">✕ Închide</button>
+        
+        <h2 class="section-title">LISTĂ TARIFE</h2>
+        
+        <div class="price-list-container">
+            <div class="price-column">
+                <h3 class="price-category">MAKEUP</h3>
+                <div class="price-item"><span>Clasic</span> <span class="dots"></span> <span>300 lei</span></div>
+                <div class="price-item"><span>Soft Glam</span> <span class="dots"></span> <span>350 lei</span></div>
+                <div class="price-item"><span>Full Glam</span> <span class="dots"></span> <span>400 lei</span></div>
+                <div class="price-item"><span>Mireasă</span> <span class="dots"></span> <span>600 lei</span></div>
+                <div class="price-item"><span>De seară</span> <span class="dots"></span> <span>350 lei</span></div>
+                <div class="price-item"><span>Natural</span> <span class="dots"></span> <span>250 lei</span></div>
+                <div class="price-item"><span>Smokey</span> <span class="dots"></span> <span>400 lei</span></div>
+                <div class="price-item"><span>Luxury</span> <span class="dots"></span> <span>500 lei</span></div>
+            </div>
+            <div class="price-column">
+                <h3 class="price-category">EXTRA</h3>
+                <div class="price-item"><span>Gene</span> <span class="dots"></span> <span>50 lei</span></div>
+                <div class="price-item"><span>Retuș</span> <span class="dots"></span> <span>100 lei</span></div>
+                <div class="price-item"><span>Fixare</span> <span class="dots"></span> <span>50 lei</span></div>
+                <div class="price-item"><span>Glow</span> <span class="dots"></span> <span>50 lei</span></div>
+            </div>
+        </div>
+    </div>
+</div>
+        
+       
+
+    <section id="despre" class="about-section">
+        <div class="about-container">
+            <div class="about-images">
+                <div class="image-wrapper model-wrapper">
+                    <img src="images/1.1.webp" alt="Makeup Art" class="reveal-img">
+                </div>
+                <div class="image-wrapper salon-wrapper">
+                    <img src="images/1.2.jpg" alt="Salon Interior" class="reveal-img">
+                </div>
+            </div>
+            <div class="about-content">
+                <h2 class="about-title">Povestea din spatele <br> <span>Strălucirii Tale</span></h2>
+                <div class="divider"></div>
+                <p class="about-intro">Din 2020, Salonul BettyGlow nu este doar un spațiu, ci o destinație a eleganței absolute.</p>
+                <ul class="about-list">
+                    <li><span>Creativitate:</span> Betty transformă machiajul într-o formă de artă personalizată.</li>
+                    <li><span>Filozofie:</span> Credem în evidențierea frumuseții naturale, nu în mascarea ei.</li>
+                    <li><span>Încredere:</span> Fiecare atingere este menită să îți ofere strălucirea pe care o meriți.</li>
+                </ul>
+                <div class="signature">Cu drag, Betty</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews-section">
+        <h2 class="section-title">Ce spun clientele</h2>
+        <div class="reviews-container">
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Cea mai bună experiență! Betty are un talent incredibil de a evidenția trăsăturile naturale."</p>
+                <span class="client-name">- Maria Ionescu</span>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Am apelat la Betty pentru machiajul de mireasă și a fost peste așteptări. Recomand!"</p>
+                <span class="client-name">- Elena Vasilescu</span>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Produse de calitate superioară și o atmosferă foarte caldă. Betty este o profesionistă."</p>
+                <span class="client-name">- Alexandra M.</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="rezervari" class="booking-section">
+        <div class="booking-container">
+            <div class="booking-content">
+                <div class="booking-info">
+                    <h2 class="about-title">Alege <span>Serviciul</span></h2>
+                    <p>Completează formularul și te vom contacta pentru confirmarea programării.</p>
+                </div>
+                <div class="booking-form-wrapper">
+                    <form class="booking-form">
+                        <input type="text" placeholder="Nume Complet" required>
+                        <div class="input-row">
+                            <input type="tel" placeholder="Telefon" required>
+                            <input type="date" required>
+                        </div>
+                        <select required>
+                            <option value="" disabled selected>Alege Tipul de Makeup</option>
+                            <option>Clasic Makeup</option>
+                            <option>Soft Glam</option>
+                            <option>Full Glam</option>
+                            <option>Smokey Eye</option>
+                            <option>Mireasă </option>
+                            <option>Machiaj de Seară</option>
+                            <option>Natural Look</option>
+                            <option>Luxury Experience</option>
+                        </select>
+                        <textarea placeholder="Mesaj sau detalii suplimentare..." rows="3"></textarea>
+                        <button type="submit" class="submit-btn">TRIMITE REZERVAREA</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <h2 class="section-title">Hai să <span>Comunicăm</span></h2>
+            <div class="contact-grid">
+                <div class="contact-box">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>hello@bettyglow.ro</p>
+                </div>
+                <a href="https://www.instagram.com/betty_gutu_/" target="_blank" class="contact-box social-box">
+                    <i class="fab fa-instagram"></i>
+                    <h3>Instagram</h3>
+                    <p>@betty_gutu_</p>
+                </a>
+                <a href="https://www.tiktok.com/@_be11y_/" target="_blank" class="contact-box social-box">
+                    <i class="fab fa-tiktok"></i>
+                    <h3>TikTok</h3>
+                    <p>@_be11y_</p>
+                </a>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 BettyGlow Studio. Realizat cu stil.</p>
+    </footer>
+
+</body>
+<script>
+    function togglePrices() {
+        var overlay = document.getElementById('price-overlay');
+        
+        if (overlay.style.display === "none" || overlay.style.display === "") {
+            overlay.style.display = "flex";
+            document.body.style.overflow = "hidden"; // blochează scroll-ul paginii
+        } else {
+            overlay.style.display = "none";
+            document.body.style.overflow = "auto"; // deblochează scroll-ul
+        }
+    }
+</script>
+</html>
